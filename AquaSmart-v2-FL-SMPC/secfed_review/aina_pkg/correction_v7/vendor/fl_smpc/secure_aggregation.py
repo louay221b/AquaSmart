@@ -126,11 +126,11 @@ def quantize(vector: np.ndarray | Sequence[float], dimension: int,
 class SecureClient:
     """Client holds Ed25519 signing secret and per-round X25519 private key."""
 
-    def __init__(self, client_id: str):
+    def __init__(self, client_id: str, *, signing_key: ed25519.Ed25519PrivateKey | None = None):
         if not client_id or not isinstance(client_id, str):
             raise ValueError('client_id must be nonempty')
         self.client_id = client_id
-        self.__signing = ed25519.Ed25519PrivateKey.generate()
+        self.__signing = signing_key if signing_key is not None else ed25519.Ed25519PrivateKey.generate()
         self.__dh = None
         self.__round = None
         self.__used = False

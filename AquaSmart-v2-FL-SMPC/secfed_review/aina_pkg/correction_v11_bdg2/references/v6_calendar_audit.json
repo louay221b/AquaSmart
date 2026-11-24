@@ -1,0 +1,770 @@
+{
+  "protocol": "bdg2-v6-audit",
+  "data": {
+    "metadata": {
+      "sha256": "992d0b29f24f96ad4332bc4dbb534b7bdd7dd2689aad093f94e93068ecddca02",
+      "bytes": 272024
+    },
+    "weather": {
+      "sha256": "a8189f1c6acdf3b9933a9e6354b8e7c1278cd56a7075929623a17565d44f04bd",
+      "bytes": 19457782
+    },
+    "electricity": {
+      "sha256": "039d909d8981e2d69eaeb366144e6ab7e84fa5e7e216aee42bddd95384a66418",
+      "bytes": 174239039
+    }
+  },
+  "recorded_timestamp_rows": 17544,
+  "cut1": "2017-01-01 00:00:00",
+  "cut2": "2017-07-01 00:00:00",
+  "embargo_days": 2,
+  "features": [
+    "airTemperature",
+    "dewTemperature",
+    "windSpeed",
+    "hour_sin",
+    "hour_cos",
+    "weekend",
+    "log_sqm"
+  ],
+  "target": "log1p(kwh)",
+  "eligible_for_training": [
+    "Bear",
+    "Bobcat",
+    "Bull",
+    "Cockatoo",
+    "Eagle",
+    "Fox",
+    "Gator",
+    "Hog",
+    "Lamb",
+    "Moose",
+    "Panther",
+    "Peacock",
+    "Rat",
+    "Robin",
+    "Wolf"
+  ],
+  "chronology_recorded_wall_time": {
+    "fit": {
+      "first": "2016-01-01 00:00:00",
+      "last": "2016-12-29 23:00:00"
+    },
+    "validation": {
+      "first": "2017-01-01 00:00:00",
+      "last": "2017-06-28 23:00:00"
+    },
+    "test": {
+      "first": "2017-07-01 00:00:00",
+      "last": "2017-12-31 23:00:00"
+    }
+  },
+  "sites": {
+    "Bear": {
+      "matched_buildings": 92,
+      "timezone_metadata": [
+        "US/Pacific"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 747096,
+          "buildings": 92,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 390444,
+          "buildings": 92,
+          "days": 179,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 400297,
+          "buildings": 92,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 67081,
+      "missing_weather_rows": 447,
+      "calendar_excluded_valid_rows": 8683,
+      "raw_building_hours": 1614048,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Bobcat": {
+      "matched_buildings": 35,
+      "timezone_metadata": [
+        "US/Mountain"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 238867,
+          "buildings": 32,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 75515,
+          "buildings": 27,
+          "days": 139,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 118352,
+          "buildings": 33,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 174622,
+      "missing_weather_rows": 4366,
+      "calendar_excluded_valid_rows": 2318,
+      "raw_building_hours": 614040,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Bull": {
+      "matched_buildings": 123,
+      "timezone_metadata": [
+        "US/Central"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 1014684,
+          "buildings": 123,
+          "days": 364,
+          "first": "2016-01-01 01:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 510491,
+          "buildings": 123,
+          "days": 179,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 508370,
+          "buildings": 122,
+          "days": 183,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 76450,
+      "missing_weather_rows": 36594,
+      "calendar_excluded_valid_rows": 11323,
+      "raw_building_hours": 2157912,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Cockatoo": {
+      "matched_buildings": 117,
+      "timezone_metadata": [
+        "US/Eastern"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 801424,
+          "buildings": 117,
+          "days": 313,
+          "first": "2016-01-01 07:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 470478,
+          "buildings": 117,
+          "days": 179,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 478047,
+          "buildings": 117,
+          "days": 182,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 227314,
+      "missing_weather_rows": 64587,
+      "calendar_excluded_valid_rows": 10798,
+      "raw_building_hours": 2052648,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Crow": {
+      "matched_buildings": 5,
+      "timezone_metadata": [
+        "US/Eastern"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 42258,
+          "buildings": 5,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 20393,
+          "buildings": 5,
+          "days": 176,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 15482,
+          "buildings": 5,
+          "days": 146,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-11-23 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 6884,
+      "missing_weather_rows": 2288,
+      "calendar_excluded_valid_rows": 415,
+      "raw_building_hours": 87720,
+      "included_for_training": false,
+      "reasons": [
+        "fewer than 10 matched buildings",
+        "fit coverage",
+        "validation coverage"
+      ],
+      "test_available": true
+    },
+    "Eagle": {
+      "matched_buildings": 106,
+      "timezone_metadata": [
+        "US/Eastern"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 842598,
+          "buildings": 102,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 435169,
+          "buildings": 103,
+          "days": 179,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 435385,
+          "buildings": 103,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 132167,
+      "missing_weather_rows": 4750,
+      "calendar_excluded_valid_rows": 9595,
+      "raw_building_hours": 1859664,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Fox": {
+      "matched_buildings": 137,
+      "timezone_metadata": [
+        "US/Mountain"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 1174748,
+          "buildings": 136,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 577979,
+          "buildings": 136,
+          "days": 179,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 595047,
+          "buildings": 136,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 41079,
+      "missing_weather_rows": 1761,
+      "calendar_excluded_valid_rows": 12914,
+      "raw_building_hours": 2403528,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Gator": {
+      "matched_buildings": 74,
+      "timezone_metadata": [
+        "US/Eastern"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 561425,
+          "buildings": 73,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 273776,
+          "buildings": 74,
+          "days": 178,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 282720,
+          "buildings": 67,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 175133,
+      "missing_weather_rows": 210,
+      "calendar_excluded_valid_rows": 4992,
+      "raw_building_hours": 1298256,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Hog": {
+      "matched_buildings": 152,
+      "timezone_metadata": [
+        "US/Central"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 1227173,
+          "buildings": 144,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 619753,
+          "buildings": 146,
+          "days": 179,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 641337,
+          "buildings": 149,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 163993,
+      "missing_weather_rows": 573,
+      "calendar_excluded_valid_rows": 13859,
+      "raw_building_hours": 2666688,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Lamb": {
+      "matched_buildings": 146,
+      "timezone_metadata": [
+        "Europe/London"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 1228663,
+          "buildings": 146,
+          "days": 364,
+          "first": "2016-01-01 01:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 541613,
+          "buildings": 144,
+          "days": 179,
+          "first": "2017-01-01 01:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 587563,
+          "buildings": 137,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 183782,
+      "missing_weather_rows": 6964,
+      "calendar_excluded_valid_rows": 12839,
+      "raw_building_hours": 2561424,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Moose": {
+      "matched_buildings": 13,
+      "timezone_metadata": [
+        "US/Eastern"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 98121,
+          "buildings": 13,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 44890,
+          "buildings": 11,
+          "days": 176,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 48374,
+          "buildings": 12,
+          "days": 177,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 27360,
+      "missing_weather_rows": 8367,
+      "calendar_excluded_valid_rows": 960,
+      "raw_building_hours": 228072,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Mouse": {
+      "matched_buildings": 7,
+      "timezone_metadata": [
+        "Europe/London"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 56495,
+          "buildings": 7,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 21629,
+          "buildings": 7,
+          "days": 179,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 13767,
+          "buildings": 5,
+          "days": 115,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-10-23 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 30241,
+      "missing_weather_rows": 182,
+      "calendar_excluded_valid_rows": 494,
+      "raw_building_hours": 122808,
+      "included_for_training": false,
+      "reasons": [
+        "fewer than 10 matched buildings",
+        "fit coverage",
+        "validation coverage"
+      ],
+      "test_available": true
+    },
+    "Panther": {
+      "matched_buildings": 105,
+      "timezone_metadata": [
+        "US/Eastern"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 556993,
+          "buildings": 105,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 448934,
+          "buildings": 105,
+          "days": 179,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 461195,
+          "buildings": 105,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 364968,
+      "missing_weather_rows": 4,
+      "calendar_excluded_valid_rows": 10026,
+      "raw_building_hours": 1842120,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Peacock": {
+      "matched_buildings": 45,
+      "timezone_metadata": [
+        "US/Eastern"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 311866,
+          "buildings": 36,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 177743,
+          "buildings": 45,
+          "days": 179,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 194863,
+          "buildings": 45,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 98227,
+      "missing_weather_rows": 2977,
+      "calendar_excluded_valid_rows": 3804,
+      "raw_building_hours": 789480,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Rat": {
+      "matched_buildings": 305,
+      "timezone_metadata": [
+        "US/Eastern"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 2540741,
+          "buildings": 304,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 1159946,
+          "buildings": 284,
+          "days": 179,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 1174721,
+          "buildings": 276,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 443728,
+      "missing_weather_rows": 5366,
+      "calendar_excluded_valid_rows": 26418,
+      "raw_building_hours": 5350920,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Robin": {
+      "matched_buildings": 52,
+      "timezone_metadata": [
+        "Europe/London"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 451853,
+          "buildings": 52,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 218854,
+          "buildings": 51,
+          "days": 179,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 224817,
+          "buildings": 51,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 10370,
+      "missing_weather_rows": 1498,
+      "calendar_excluded_valid_rows": 4896,
+      "raw_building_hours": 912288,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    },
+    "Shrew": {
+      "matched_buildings": 9,
+      "timezone_metadata": [
+        "Europe/London"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 78385,
+          "buildings": 9,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 6823,
+          "buildings": 9,
+          "days": 88,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-03-29 00:00:00"
+        },
+        "test": {
+          "valid_rows": 0,
+          "buildings": 0,
+          "days": 0,
+          "first": null,
+          "last": null
+        }
+      },
+      "invalid_meter_rows": 72040,
+      "missing_weather_rows": 216,
+      "calendar_excluded_valid_rows": 432,
+      "raw_building_hours": 157896,
+      "included_for_training": false,
+      "reasons": [
+        "fewer than 10 matched buildings",
+        "fit coverage",
+        "validation coverage"
+      ],
+      "test_available": false
+    },
+    "Swan": {
+      "matched_buildings": 19,
+      "timezone_metadata": [
+        "US/Pacific"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 0,
+          "buildings": 0,
+          "days": 0,
+          "first": null,
+          "last": null
+        },
+        "validation": {
+          "valid_rows": 74649,
+          "buildings": 19,
+          "days": 179,
+          "first": "2017-01-01 01:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 83339,
+          "buildings": 19,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 174155,
+      "missing_weather_rows": 281,
+      "calendar_excluded_valid_rows": 912,
+      "raw_building_hours": 333336,
+      "included_for_training": false,
+      "reasons": [
+        "fit coverage"
+      ],
+      "test_available": true
+    },
+    "Wolf": {
+      "matched_buildings": 36,
+      "timezone_metadata": [
+        "Europe/Dublin"
+      ],
+      "partitions": {
+        "fit": {
+          "valid_rows": 311737,
+          "buildings": 36,
+          "days": 364,
+          "first": "2016-01-01 00:00:00",
+          "last": "2016-12-29 23:00:00"
+        },
+        "validation": {
+          "valid_rows": 154377,
+          "buildings": 36,
+          "days": 179,
+          "first": "2017-01-01 00:00:00",
+          "last": "2017-06-28 23:00:00"
+        },
+        "test": {
+          "valid_rows": 158444,
+          "buildings": 36,
+          "days": 184,
+          "first": "2017-07-01 00:00:00",
+          "last": "2017-12-31 23:00:00"
+        }
+      },
+      "invalid_meter_rows": 2259,
+      "missing_weather_rows": 1383,
+      "calendar_excluded_valid_rows": 3384,
+      "raw_building_hours": 631584,
+      "included_for_training": true,
+      "reasons": [],
+      "test_available": true
+    }
+  },
+  "notes": [
+    "Raw electricity chosen explicitly; finite strictly positive kWh as in original loader. Zero exclusion can bias results.",
+    "Weather joined by site and recorded timestamp; missing or nonfinite weather excluded.",
+    "No imputation, scaling, sampling, or training in audit.",
+    "Calendar partition uses recorded local wall time; two-day embargo reduces timezone boundary overlap but does not verify actual timezone alignment.",
+    "Eligibility uses fit and validation coverage only, not test performance.",
+    "Contemporaneous load estimation, not future forecast."
+  ]
+}

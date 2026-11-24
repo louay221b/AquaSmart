@@ -19,3 +19,15 @@ security_results/
 *.p12
 *.pfx
 *results*.zip
+
+# V10 / V11 experimental outputs and private site bundles
+scarcity_results/
+bdg2_v11_prepared/
+bdg2_v11_results/
+bdg2_v11_summary/
+v11_results/
+private/
+*.npz
+*.sqlite
+.env
+.env.*

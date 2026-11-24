@@ -1,4 +1,4 @@
-# SecFed — reproducible experiments (V1–V9)
+# SecFed — reproducible experiments (V1–V11)
 
 This directory holds the **experiment code and unit tests** from the SecFed research review; it was imported additively and does not overwrite the separate AquaSmart `fl_smpc` experiments already committed on `research/improve-experiments`.
 
@@ -14,7 +14,12 @@ This directory holds the **experiment code and unit tests** from the SecFed rese
 - `correction_v7/`: TCP/mTLS secure aggregation pilot and full recursive training, with source vendored from AquaSmart V4.5 for reproducibility.
 - `correction_v8/`: paired cost benchmark (FedAvg over mTLS vs. secure aggregation).
 - `correction_v9/`: targeted security-failure scenarios.
+- `correction_v10/`: scarcity-of-local-data comparison, five seeds, frozen V5/V6 reference results and plotting.
+- `correction_v11/`: isolated per-site training and masking for the aquaculture case (Linux Bubblewrap/mTLS).
+- `correction_v11_bdg2/`: 15 independent BDG2 client processes, per-site preparation, secure replay verification and summary scripts (5 seeds; 180 rounds).
 - `scripts/`: reproducible figure/table-generation scripts (require result JSONs exported separately; the six-panel generator expects the documented `scripts/data/` structure).
+
+For V10/V11 details and threat-model qualifications, see [README_V10_V11.md](README_V10_V11.md).
 
 ## Requirements
 
@@ -54,7 +59,7 @@ python correction_v9/run_security_validation.py --help
 
 - Aquaculture CSVs are expected in the local project `dataset/` directory, **not committed**.
 - Building Data Genome 2 (`metadata.csv`, `weather.csv`, `electricity.csv`) is expected in a local `bdg2_dataset/` folder. Check its redistribution license before sharing copies.
-- V5/V6 frozen manifests and test JSON files are available in previously exported archives; these files are omitted from this *code-only* commit.
+- V5/V6 frozen manifests and reference test JSON files are included within `correction_v10/references/` and `correction_v11_bdg2/references/` for reproducibility; raw datasets and full runtime outputs are not committed.
 - Keep retrospective test acknowledgement switches explicit; do not retune after inspecting test values.
 - The V7 mTLS prototype runs local loopback processes; its controller has access to plaintext contributions during orchestration. Do not equate its threat model with malicious-server secure aggregation.
 - V8 reports application-level bytes and sampled summed process RSS rather than complete wire traffic or device memory.

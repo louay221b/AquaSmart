@@ -1,0 +1,1247 @@
+{
+  "protocol": "synchronized-v5-retrospective",
+  "mode": "intervals",
+  "cap": 3000,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "quick": false,
+  "selection": "macro",
+  "data": {
+    "IoTpond1": {
+      "raw_rows": 83126,
+      "clean_rows": 82966,
+      "blocks": 72,
+      "weight_runs": 72,
+      "missing_nitrate": 0,
+      "included": true,
+      "sha256": "102187a176eb642718632221cbb4cf880dd10fa4b6ca23c2e75bb560cfd4a8a6"
+    },
+    "IoTPond10": {
+      "raw_rows": 620,
+      "clean_rows": 581,
+      "blocks": 15,
+      "weight_runs": 15,
+      "missing_nitrate": 0,
+      "included": true,
+      "sha256": "66c1fb6c5c95654b5862e05e4126cc440b8dc772ec8658d6e466ab36068afd15"
+    },
+    "IoTPond11": {
+      "raw_rows": 3165,
+      "clean_rows": 2616,
+      "blocks": 9,
+      "weight_runs": 13,
+      "missing_nitrate": 0,
+      "included": true,
+      "sha256": "7ecc7d213e9aaa4bf95e6aec504b592d8d7901f01e50d2e44476967700f10c41"
+    },
+    "IoTPond12": {
+      "raw_rows": 3590,
+      "clean_rows": 3589,
+      "blocks": 9,
+      "weight_runs": 10,
+      "missing_nitrate": 0,
+      "included": true,
+      "sha256": "f7bf7bcf03e7bb5d4c81cfc2890be5b0b358b894664b9fab762229df7e3ba163"
+    },
+    "IoTPond2": {
+      "raw_rows": 172249,
+      "clean_rows": 95945,
+      "blocks": 81,
+      "weight_runs": 81,
+      "missing_nitrate": 0,
+      "included": true,
+      "sha256": "be6b8d9113d2c32d82a6fe8fa51538bcd1085a1034681e8b7f2d67275436eb63"
+    },
+    "IoTPond3": {
+      "raw_rows": 169185,
+      "clean_rows": 160698,
+      "blocks": 75,
+      "weight_runs": 75,
+      "missing_nitrate": 0,
+      "included": true,
+      "sha256": "a1980e80250bfd610274acb3e281ebf93ba2b1e5449c61982bf97d262f8c01be"
+    },
+    "IoTPond4": {
+      "raw_rows": 89844,
+      "clean_rows": 89137,
+      "blocks": 67,
+      "weight_runs": 67,
+      "missing_nitrate": 0,
+      "included": true,
+      "sha256": "ff3822f2e28b191e126d9b92fc6ea6a7be36b1fc5924ac97af1a83f7ec598634"
+    },
+    "IoTPond6": {
+      "raw_rows": 91050,
+      "clean_rows": 80667,
+      "blocks": 81,
+      "weight_runs": 81,
+      "missing_nitrate": 0,
+      "included": true,
+      "sha256": "5da60c205dc569f147ec9f20b285c869884171741316a3b9af052850b68193ed"
+    },
+    "IoTPond7": {
+      "raw_rows": 279612,
+      "clean_rows": 64626,
+      "blocks": 54,
+      "weight_runs": 54,
+      "missing_nitrate": 0,
+      "included": true,
+      "sha256": "2843c355ea53f5ecfb022279fd4689552d9576bbcff7553dbb8652757bb9f1e3"
+    },
+    "IoTPond8": {
+      "raw_rows": 70744,
+      "clean_rows": 41413,
+      "blocks": 37,
+      "weight_runs": 38,
+      "missing_nitrate": 0,
+      "included": true,
+      "sha256": "1260a962f979876a1d451a55208bcd9e7fef077e3d13ccfee98863f6afb128a7"
+    },
+    "IoTPond9": {
+      "raw_rows": 151785,
+      "clean_rows": 150406,
+      "blocks": 99,
+      "weight_runs": 99,
+      "missing_nitrate": 0,
+      "included": true,
+      "sha256": "9e3aea85c8f2b68504548e3ef273a8cb032a2817118d82da4a6b5758e615bf54"
+    }
+  },
+  "audit": {
+    "cut1": "2021-07-20 00:00:00",
+    "cut2": "2021-08-10 00:00:00",
+    "sites": {
+      "IoTPond10": {
+        "fit": {
+          "rows": 141,
+          "blocks": 7,
+          "intervals": 7,
+          "bounds": [
+            "2021-06-25 15:50:16",
+            "2021-07-07 15:24:32"
+          ]
+        },
+        "inner_validation": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "test": {
+          "rows": 440,
+          "blocks": 8,
+          "intervals": 8,
+          "bounds": [
+            "2021-08-12 12:59:11",
+            "2021-12-05 00:00:00"
+          ]
+        },
+        "discarded": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "included": false,
+        "exclusion_reasons": [
+          "inner validation coverage"
+        ]
+      },
+      "IoTPond11": {
+        "fit": {
+          "rows": 627,
+          "blocks": 3,
+          "intervals": 3,
+          "bounds": [
+            "2021-06-25 15:14:07",
+            "2021-07-08 17:09:22"
+          ]
+        },
+        "inner_validation": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "test": {
+          "rows": 1989,
+          "blocks": 6,
+          "intervals": 10,
+          "bounds": [
+            "2021-10-10 00:00:00",
+            "2022-02-07 00:00:00"
+          ]
+        },
+        "discarded": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "included": false,
+        "exclusion_reasons": [
+          "fit coverage",
+          "inner validation coverage"
+        ]
+      },
+      "IoTPond12": {
+        "fit": {
+          "rows": 26,
+          "blocks": 1,
+          "intervals": 1,
+          "bounds": [
+            "2021-06-25 15:14:09",
+            "2021-06-25 15:29:22"
+          ]
+        },
+        "inner_validation": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "test": {
+          "rows": 3563,
+          "blocks": 8,
+          "intervals": 9,
+          "bounds": [
+            "2021-10-10 00:00:00",
+            "2022-01-16 00:00:00"
+          ]
+        },
+        "discarded": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "included": false,
+        "exclusion_reasons": [
+          "fit coverage",
+          "inner validation coverage"
+        ]
+      },
+      "IoTPond2": {
+        "fit": {
+          "rows": 46716,
+          "blocks": 29,
+          "intervals": 29,
+          "bounds": [
+            "2021-06-19 00:00:05",
+            "2021-07-19 23:58:18"
+          ]
+        },
+        "inner_validation": {
+          "rows": 27570,
+          "blocks": 21,
+          "intervals": 21,
+          "bounds": [
+            "2021-07-20 00:00:11",
+            "2021-08-09 23:59:47"
+          ]
+        },
+        "test": {
+          "rows": 21659,
+          "blocks": 31,
+          "intervals": 31,
+          "bounds": [
+            "2021-08-10 00:00:07",
+            "2021-10-26 14:04:31"
+          ]
+        },
+        "discarded": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "included": true,
+        "exclusion_reasons": []
+      },
+      "IoTPond3": {
+        "fit": {
+          "rows": 72516,
+          "blocks": 28,
+          "intervals": 28,
+          "bounds": [
+            "2021-06-19 00:00:04",
+            "2021-07-19 13:22:40"
+          ]
+        },
+        "inner_validation": {
+          "rows": 47664,
+          "blocks": 21,
+          "intervals": 21,
+          "bounds": [
+            "2021-07-20 19:37:42",
+            "2021-08-09 23:59:47"
+          ]
+        },
+        "test": {
+          "rows": 40518,
+          "blocks": 26,
+          "intervals": 26,
+          "bounds": [
+            "2021-08-10 00:00:07",
+            "2021-10-04 13:24:36"
+          ]
+        },
+        "discarded": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "included": true,
+        "exclusion_reasons": []
+      },
+      "IoTPond4": {
+        "fit": {
+          "rows": 32978,
+          "blocks": 27,
+          "intervals": 27,
+          "bounds": [
+            "2021-06-19 00:00:22",
+            "2021-07-19 22:22:03"
+          ]
+        },
+        "inner_validation": {
+          "rows": 38186,
+          "blocks": 18,
+          "intervals": 18,
+          "bounds": [
+            "2021-07-20 00:10:03",
+            "2021-08-09 23:59:08"
+          ]
+        },
+        "test": {
+          "rows": 17973,
+          "blocks": 22,
+          "intervals": 22,
+          "bounds": [
+            "2021-08-10 00:00:27",
+            "2021-09-05 23:58:59"
+          ]
+        },
+        "discarded": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "included": true,
+        "exclusion_reasons": []
+      },
+      "IoTPond6": {
+        "fit": {
+          "rows": 41403,
+          "blocks": 28,
+          "intervals": 28,
+          "bounds": [
+            "2021-06-19 00:01:46",
+            "2021-07-19 23:59:48"
+          ]
+        },
+        "inner_validation": {
+          "rows": 16651,
+          "blocks": 18,
+          "intervals": 18,
+          "bounds": [
+            "2021-07-20 00:00:08",
+            "2021-08-09 22:11:56"
+          ]
+        },
+        "test": {
+          "rows": 22613,
+          "blocks": 35,
+          "intervals": 35,
+          "bounds": [
+            "2021-08-10 15:24:35",
+            "2021-10-12 15:22:31"
+          ]
+        },
+        "discarded": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "included": true,
+        "exclusion_reasons": []
+      },
+      "IoTPond7": {
+        "fit": {
+          "rows": 1820,
+          "blocks": 21,
+          "intervals": 21,
+          "bounds": [
+            "2021-06-18 13:02:10",
+            "2021-07-19 20:14:51"
+          ]
+        },
+        "inner_validation": {
+          "rows": 35024,
+          "blocks": 20,
+          "intervals": 20,
+          "bounds": [
+            "2021-07-20 10:48:08",
+            "2021-08-08 16:20:56"
+          ]
+        },
+        "test": {
+          "rows": 21115,
+          "blocks": 12,
+          "intervals": 12,
+          "bounds": [
+            "2021-08-11 00:00:15",
+            "2021-08-23 01:05:13"
+          ]
+        },
+        "discarded": {
+          "rows": 6667,
+          "blocks": 1,
+          "intervals": 1,
+          "bounds": [
+            "2021-08-09 11:07:02",
+            "2021-08-10 23:59:56"
+          ]
+        },
+        "included": true,
+        "exclusion_reasons": []
+      },
+      "IoTPond8": {
+        "fit": {
+          "rows": 10700,
+          "blocks": 13,
+          "intervals": 14,
+          "bounds": [
+            "2021-06-18 00:00:00",
+            "2021-07-04 00:00:00"
+          ]
+        },
+        "inner_validation": {
+          "rows": 29461,
+          "blocks": 16,
+          "intervals": 16,
+          "bounds": [
+            "2021-07-20 00:00:00",
+            "2021-08-04 00:00:00"
+          ]
+        },
+        "test": {
+          "rows": 1252,
+          "blocks": 8,
+          "intervals": 8,
+          "bounds": [
+            "2021-08-22 00:00:00",
+            "2021-12-03 00:00:00"
+          ]
+        },
+        "discarded": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "included": true,
+        "exclusion_reasons": []
+      },
+      "IoTPond9": {
+        "fit": {
+          "rows": 58150,
+          "blocks": 29,
+          "intervals": 29,
+          "bounds": [
+            "2021-06-18 12:11:39",
+            "2021-07-19 20:36:09"
+          ]
+        },
+        "inner_validation": {
+          "rows": 25554,
+          "blocks": 20,
+          "intervals": 20,
+          "bounds": [
+            "2021-07-20 00:19:29",
+            "2021-08-09 11:10:06"
+          ]
+        },
+        "test": {
+          "rows": 66702,
+          "blocks": 50,
+          "intervals": 50,
+          "bounds": [
+            "2021-08-10 00:00:07",
+            "2021-10-13 04:37:10"
+          ]
+        },
+        "discarded": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "included": true,
+        "exclusion_reasons": []
+      },
+      "IoTpond1": {
+        "fit": {
+          "rows": 37001,
+          "blocks": 22,
+          "intervals": 22,
+          "bounds": [
+            "2021-06-19 00:00:05",
+            "2021-07-19 23:58:18"
+          ]
+        },
+        "inner_validation": {
+          "rows": 27568,
+          "blocks": 21,
+          "intervals": 21,
+          "bounds": [
+            "2021-07-20 00:00:11",
+            "2021-08-09 23:59:47"
+          ]
+        },
+        "test": {
+          "rows": 18397,
+          "blocks": 29,
+          "intervals": 29,
+          "bounds": [
+            "2021-08-10 00:00:07",
+            "2021-10-12 16:32:48"
+          ]
+        },
+        "discarded": {
+          "rows": 0,
+          "blocks": 0,
+          "intervals": 0,
+          "bounds": null
+        },
+        "included": true,
+        "exclusion_reasons": []
+      }
+    },
+    "eligible": [
+      "IoTPond2",
+      "IoTPond3",
+      "IoTPond4",
+      "IoTPond6",
+      "IoTPond7",
+      "IoTPond8",
+      "IoTPond9",
+      "IoTpond1"
+    ],
+    "chronology": {
+      "latest_fit": "2021-07-19 23:59:48",
+      "earliest_inner_validation": "2021-07-20 00:00:00",
+      "latest_refit": "2021-08-09 23:59:47",
+      "earliest_test": "2021-08-10 00:00:07",
+      "calendar_safe": true
+    }
+  },
+  "counts": {
+    "IoTPond2": {
+      "inner_train_blocks": 29,
+      "inner_val_blocks": 21
+    },
+    "IoTPond3": {
+      "inner_train_blocks": 28,
+      "inner_val_blocks": 21
+    },
+    "IoTPond4": {
+      "inner_train_blocks": 27,
+      "inner_val_blocks": 18
+    },
+    "IoTPond6": {
+      "inner_train_blocks": 28,
+      "inner_val_blocks": 18
+    },
+    "IoTPond7": {
+      "inner_train_blocks": 21,
+      "inner_val_blocks": 20
+    },
+    "IoTPond8": {
+      "inner_train_blocks": 13,
+      "inner_val_blocks": 16
+    },
+    "IoTPond9": {
+      "inner_train_blocks": 29,
+      "inner_val_blocks": 20
+    },
+    "IoTpond1": {
+      "inner_train_blocks": 22,
+      "inner_val_blocks": 21
+    }
+  },
+  "code_sha256": {
+    "correction_v1/protocol.py": "54eecf75f37c9aad551d71d5745633ff63a9d61c90b87fcba66a82f83e7f92e4",
+    "correction_v3/run_adaptive.py": "862cb89a8d4606df1d290b84a47836b29b3e5423b1938f2329091a8e35c83cc7",
+    "correction_v2/run_personalized.py": "d14732f87b6451b2436a8878c7711bc58c16ddefb9fcd56418854a3254fb5ee0",
+    "correction_v1/run_corrected.py": "0dad1ab5302a6132c15c552e9e6814a1732e3d768b4324abfb7a034a4c3a943a",
+    "sims/rcore.py": "bf7d43e012281f1fb72d430f2dc7587e4c6ab2b0cb32aff8a69e47fe171f093e",
+    "correction_v4/run_frozen.py": "e279351e91569d95b079d6db2b0133faf749e6d7e0b3f7895af472fb0049f901",
+    "correction_v4/v3_reference.json": "292917a4f5d26994597e956174e0cc2ab22561c062a95b7d885d90a8eac1a2f4",
+    "correction_v5/run_synchronized.py": "bf7b3e3498030dd2a1a9c05caac7af0d5168a1d5ce5c48d516a0810d5886cacc"
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "global_config": {
+        "alpha": 0.0001,
+        "lr": 0.1,
+        "epochs": 5,
+        "rounds": 80
+      },
+      "central_alpha": 0.0001,
+      "proximal_common": [
+        0.0001,
+        10.0
+      ],
+      "proximal_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          null
+        ],
+        "IoTPond4": [
+          0.0001,
+          0.001
+        ],
+        "IoTPond6": [
+          0.0001,
+          10.0
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.0001,
+          1.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "local_common": [
+        1.0,
+        0.0
+      ],
+      "local_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond4": [
+          0.01,
+          0.0
+        ],
+        "IoTPond6": [
+          100.0,
+          0.0
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.01,
+          0.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "binary_common": [
+        0.0001,
+        null
+      ],
+      "binary_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          null
+        ],
+        "IoTPond4": [
+          0.01,
+          0.0
+        ],
+        "IoTPond6": [
+          0.0001,
+          null
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.01,
+          0.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "sgd_config": {
+        "epochs": 1,
+        "lr": 0.05,
+        "alpha": 0.0001
+      }
+    },
+    {
+      "seed": 1,
+      "global_config": {
+        "alpha": 0.0001,
+        "lr": 0.1,
+        "epochs": 5,
+        "rounds": 80
+      },
+      "central_alpha": 0.0001,
+      "proximal_common": [
+        0.0001,
+        10.0
+      ],
+      "proximal_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          null
+        ],
+        "IoTPond4": [
+          0.0001,
+          0.001
+        ],
+        "IoTPond6": [
+          0.0001,
+          10.0
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.0001,
+          1.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "local_common": [
+        1.0,
+        0.0
+      ],
+      "local_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond4": [
+          0.01,
+          0.0
+        ],
+        "IoTPond6": [
+          100.0,
+          0.0
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.01,
+          0.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "binary_common": [
+        0.0001,
+        null
+      ],
+      "binary_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          null
+        ],
+        "IoTPond4": [
+          0.01,
+          0.0
+        ],
+        "IoTPond6": [
+          0.0001,
+          null
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.01,
+          0.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "sgd_config": {
+        "epochs": 1,
+        "lr": 0.05,
+        "alpha": 0.0001
+      }
+    },
+    {
+      "seed": 2,
+      "global_config": {
+        "alpha": 0.0001,
+        "lr": 0.1,
+        "epochs": 5,
+        "rounds": 80
+      },
+      "central_alpha": 0.0001,
+      "proximal_common": [
+        0.0001,
+        10.0
+      ],
+      "proximal_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          null
+        ],
+        "IoTPond4": [
+          0.0001,
+          0.001
+        ],
+        "IoTPond6": [
+          0.0001,
+          10.0
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.0001,
+          1.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "local_common": [
+        1.0,
+        0.0
+      ],
+      "local_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond4": [
+          0.01,
+          0.0
+        ],
+        "IoTPond6": [
+          100.0,
+          0.0
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.01,
+          0.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "binary_common": [
+        0.0001,
+        null
+      ],
+      "binary_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          null
+        ],
+        "IoTPond4": [
+          0.01,
+          0.0
+        ],
+        "IoTPond6": [
+          0.0001,
+          null
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.01,
+          0.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "sgd_config": {
+        "epochs": 1,
+        "lr": 0.05,
+        "alpha": 0.0001
+      }
+    },
+    {
+      "seed": 3,
+      "global_config": {
+        "alpha": 0.0001,
+        "lr": 0.1,
+        "epochs": 5,
+        "rounds": 80
+      },
+      "central_alpha": 0.0001,
+      "proximal_common": [
+        0.0001,
+        10.0
+      ],
+      "proximal_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          null
+        ],
+        "IoTPond4": [
+          0.0001,
+          0.001
+        ],
+        "IoTPond6": [
+          0.0001,
+          10.0
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.0001,
+          1.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "local_common": [
+        1.0,
+        0.0
+      ],
+      "local_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond4": [
+          0.01,
+          0.0
+        ],
+        "IoTPond6": [
+          100.0,
+          0.0
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.01,
+          0.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "binary_common": [
+        0.0001,
+        null
+      ],
+      "binary_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          null
+        ],
+        "IoTPond4": [
+          0.01,
+          0.0
+        ],
+        "IoTPond6": [
+          0.0001,
+          null
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.01,
+          0.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "sgd_config": {
+        "epochs": 1,
+        "lr": 0.05,
+        "alpha": 0.0001
+      }
+    },
+    {
+      "seed": 4,
+      "global_config": {
+        "alpha": 0.0001,
+        "lr": 0.1,
+        "epochs": 5,
+        "rounds": 80
+      },
+      "central_alpha": 0.0001,
+      "proximal_common": [
+        0.0001,
+        10.0
+      ],
+      "proximal_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          null
+        ],
+        "IoTPond4": [
+          0.0001,
+          0.001
+        ],
+        "IoTPond6": [
+          0.0001,
+          10.0
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.0001,
+          1.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "local_common": [
+        1.0,
+        0.0
+      ],
+      "local_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond4": [
+          0.01,
+          0.0
+        ],
+        "IoTPond6": [
+          100.0,
+          0.0
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.01,
+          0.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "binary_common": [
+        0.0001,
+        null
+      ],
+      "binary_adaptive": {
+        "IoTPond2": [
+          0.0001,
+          0.0
+        ],
+        "IoTPond3": [
+          0.0001,
+          null
+        ],
+        "IoTPond4": [
+          0.01,
+          0.0
+        ],
+        "IoTPond6": [
+          0.0001,
+          null
+        ],
+        "IoTPond7": [
+          0.01,
+          0.0
+        ],
+        "IoTPond8": [
+          0.01,
+          0.0
+        ],
+        "IoTPond9": [
+          1.0,
+          0.0
+        ],
+        "IoTpond1": [
+          0.001,
+          0.0
+        ]
+      },
+      "sgd_config": {
+        "epochs": 1,
+        "lr": 0.05,
+        "alpha": 0.0001
+      }
+    }
+  ],
+  "notes": [
+    "Calendar-aligned retrospective estimate, not independently collected prospective data",
+    "Blocks are weight-run/timestamp proxies inferred retrospectively; crossing blocks discarded",
+    "Same-recorded-time interval sensor averages estimate contemporaneous weight, not a future-horizon forecast",
+    "Cohort requires training and validation coverage plus at least one test block; coverage selection is retrospective",
+    "Selection macro on inner validation only; refit on fit+inner validation complete blocks; test never used for tuning",
+    "Pooled preprocessing and Gaussian masking simulation, not end-to-end cryptographic privacy",
+    "Boundaries in recorded wall time; timezone and label acquisition times not independently verified"
+  ]
+}
