@@ -1,0 +1,113 @@
+{
+  "atol": 1e-07,
+  "data_policy": "Exact original sampling, compare raw CSV hashes against V6, no cache shipped, no tuning, no new claims",
+  "protocol": "V15A-reproduction-supervisor-v4",
+  "rtol": 1e-07,
+  "runner_sha256": "1a5e7899a4ce07dee5ff302f66031798db917b2977603cd910791ca99d99078c",
+  "source_and_reference_sha256": {
+    "bdg2_load.py": "34c237dac95bccdd13f4f145c1bab49a6f1e87455850a6064c915ef2be59126a",
+    "eb_pilot.py": "e16e9f140aa2aa762c92cb6727ec57f7809a2f0e8ca359be6b44b83f91dc7a1e",
+    "eb_pilot_results.csv": "2b0afb8d2f8b7e9f4f36f97eee2b2161c264694acc0aa1c3c18980a57ec187e8",
+    "eb_pilot_results_ridgefix.csv": "31f2582bf1ccc975248750331e6bae1e58f04fa4698cd0924f11c52a8edc1eab",
+    "eb_pilot_ridgefix.py": "55f2fb2a3c1086c60cde5a5fa7cf70874b7491e6ed3357c543824173628c45e7",
+    "leakage.py": "a9a4f78729826fcca46d1b2e6f3e952f945a973646fc545ed66d0d0b570b2501",
+    "leakage_content.csv": "edd3871e2f112436d81bce8129e769fecb4588b80f712cf908f7b35137eac74d",
+    "leakage_content_fix.csv": "edd3871e2f112436d81bce8129e769fecb4588b80f712cf908f7b35137eac74d",
+    "leakage_dp.csv": "02c5e2d5db82f8e1cd53bb5af4fe36ef15e9ff4f84963cb7798bb6c22b6277ea",
+    "leakage_dp_fix.csv": "96ff2d437005c1e53bde02e26b4bb001c692273e52008ee27d38e24dcef546e6",
+    "leakage_fix.py": "255ab3befdc8ad7718939c06e988bccc8db85bee8eb9cb4e76821574f5dfe1cd",
+    "loso_monitor.py": "6d216328bf536a561fc3fdf4f8ee823e8021b27ffa71317e4a4d73f5305efb39",
+    "loso_results.csv": "84b30232bf3861047b53d634a0fb751dc60f3726b5960ea03fb3e2f0d8ec0b5c",
+    "monitor2.py": "be57ee4c2ef4005fad24b87bcd7fdd563b5c8a1f48c354fbcf163dd88e9ffac5",
+    "monitor2_results.csv": "959851eeb2e578c320135fba2fbe8116e6edc6176b7a8d54c4d793f835dd2064",
+    "monitor_e.py": "4077d15d44abfe61796d554836fc6efbb9500dd498a8e42a306a51ad96fc97ab",
+    "monitor_e_results_infl1.csv": "782712df6a388f9efc7e758f3827cd9baf43c197b4b376df3ad0997db67cf85c",
+    "monitor_e_results_infl3.csv": "17448b242ee939caa27a6b3541e008fda39946eb9c8b308d9c4625fa87c18af5",
+    "monitor_e_results_infl6.csv": "f3364ab20045175ba8461c55ae18219d0897145a04ade76a8c6631b321c3e672",
+    "monitor_seasonal.py": "77ebb68d487baa8138dca44fdaafb9346f802bfc9544502787bb5ff05270ddf5",
+    "monitor_seasonal_results.csv": "6e8e24e424cd43000f0a2fd427219a894288983a99db710333543fd32cc310aa",
+    "secagg.py": "02330f7576b5eff57b14387724967290772481265d0de5db576956eb8119d80f",
+    "secure_lifecycle.py": "23c6a9b01277e7e65894eb43bda6a6a2e35efdc577df342e83fb620d4fd32635",
+    "secure_lifecycle_cost.csv": "23e97a9aca681290083fb2d0cbad912e2d11771eabc37299d5b92d53e99608e5",
+    "secure_lifecycle_cost_fix.csv": "4fd733a34d34ef08df557badb6de5970160c652e3fbcaccaa8eaaf196c68ff09",
+    "secure_lifecycle_fix.py": "6e3156dd20ffa61736a7ed275fb35df959593bab1f919db7a171656bbd82b4cc",
+    "secure_lifecycle_results.csv": "7f0a0c52949c3412e5f13a059237e5faaeda218109f6c01c236fbc12386c4170",
+    "secure_lifecycle_results_fix.csv": "583a8ffbc7d4cc215f2247f74ad063268523972ee9a62e5b91df8c66750fe0c7",
+    "ss2_cover.csv": "ff9fa290f466f0878818a210319ecc12d2ab605656d93d5372105dcc283d9876",
+    "ss2_monitor.csv": "d61761bc656c038037ed5db002800a1e9db645cf4c7c0541f059709eb3b218cf",
+    "ss2_privacy.csv": "7e771e7c4fc440a97c612e88a2a80c51bdd2a987f63d6833fbbc84f3a2fa6e8b",
+    "ss2_rmse.csv": "a9e7cce670830dcdf0c214e7419fce1bc3621f9512a982ceee2cfa7271483014",
+    "ss_twin_cover.csv": "dbf8cb6d40175cf9cbf1ec179614fb5695007684853482f5ee8e3a27764259b1",
+    "ss_twin_monitor.csv": "a1581d802112223ec49bc599abbcf081aef9fb9087ed826ea4b66add03332ef8",
+    "ss_twin_pilot.py": "b64ba88ecf21f929365ec7e9e3812b2d94bc3a4cdfe561c464cad9e1847aff8a",
+    "ss_twin_rmse.csv": "99696dce4d944a3c2a5e3bdd11da1c4f0402d105969a42c637c726d441be71f6",
+    "ss_twin_v2.py": "c2092f700bbe366a548752747305b5b40388e4a3a13b654e3ba54961a544ee7e",
+    "test_secagg.py": "3cff108a3f5fb005c489bf3af5a7e9f6e9a5eda321f69295f57df33e2341d337"
+  },
+  "source_archive_sha256": "ec001a89ccb47e609e057c18d7176b1e378c13cef53628655db7b1a55df0c899",
+  "tasks": [
+    [
+      "test_secagg.py",
+      [],
+      []
+    ],
+    [
+      "eb_pilot_ridgefix.py",
+      [],
+      [
+        "eb_pilot_results_ridgefix.csv"
+      ]
+    ],
+    [
+      "secure_lifecycle_fix.py",
+      [],
+      [
+        "secure_lifecycle_results_fix.csv",
+        "secure_lifecycle_cost_fix.csv"
+      ]
+    ],
+    [
+      "leakage_fix.py",
+      [],
+      [
+        "leakage_content_fix.csv",
+        "leakage_dp_fix.csv"
+      ]
+    ],
+    [
+      "loso_monitor.py",
+      [],
+      [
+        "loso_results.csv"
+      ]
+    ],
+    [
+      "monitor_seasonal.py",
+      [],
+      [
+        "monitor_seasonal_results.csv"
+      ]
+    ],
+    [
+      "ss_twin_pilot.py",
+      [],
+      [
+        "ss_twin_rmse.csv",
+        "ss_twin_monitor.csv",
+        "ss_twin_cover.csv"
+      ]
+    ],
+    [
+      "ss_twin_v2.py",
+      [],
+      [
+        "ss2_rmse.csv",
+        "ss2_monitor.csv",
+        "ss2_cover.csv",
+        "ss2_privacy.csv"
+      ]
+    ]
+  ],
+  "threads": 1,
+  "v6_manifest_sha256": "b201559475f3b5cf48efbc9833abba4ca146e4a8f6818770cc20b41bbed24689"
+}

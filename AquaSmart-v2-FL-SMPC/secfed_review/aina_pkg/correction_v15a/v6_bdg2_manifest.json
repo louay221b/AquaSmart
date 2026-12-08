@@ -1,0 +1,2180 @@
+{
+  "protocol": "bdg2-v6b-frozen-calendar",
+  "audit": {
+    "protocol": "bdg2-v6-audit",
+    "data": {
+      "metadata": {
+        "sha256": "992d0b29f24f96ad4332bc4dbb534b7bdd7dd2689aad093f94e93068ecddca02",
+        "bytes": 272024
+      },
+      "weather": {
+        "sha256": "a8189f1c6acdf3b9933a9e6354b8e7c1278cd56a7075929623a17565d44f04bd",
+        "bytes": 19457782
+      },
+      "electricity": {
+        "sha256": "039d909d8981e2d69eaeb366144e6ab7e84fa5e7e216aee42bddd95384a66418",
+        "bytes": 174239039
+      }
+    },
+    "recorded_timestamp_rows": 17544,
+    "cut1": "2017-01-01 00:00:00",
+    "cut2": "2017-07-01 00:00:00",
+    "embargo_days": 2,
+    "features": [
+      "airTemperature",
+      "dewTemperature",
+      "windSpeed",
+      "hour_sin",
+      "hour_cos",
+      "weekend",
+      "log_sqm"
+    ],
+    "target": "log1p(kwh)",
+    "eligible_for_training": [
+      "Bear",
+      "Bobcat",
+      "Bull",
+      "Cockatoo",
+      "Eagle",
+      "Fox",
+      "Gator",
+      "Hog",
+      "Lamb",
+      "Moose",
+      "Panther",
+      "Peacock",
+      "Rat",
+      "Robin",
+      "Wolf"
+    ],
+    "chronology_recorded_wall_time": {
+      "fit": {
+        "first": "2016-01-01 00:00:00",
+        "last": "2016-12-29 23:00:00"
+      },
+      "validation": {
+        "first": "2017-01-01 00:00:00",
+        "last": "2017-06-28 23:00:00"
+      },
+      "test": {
+        "first": "2017-07-01 00:00:00",
+        "last": "2017-12-31 23:00:00"
+      }
+    },
+    "sites": {
+      "Bear": {
+        "matched_buildings": 92,
+        "timezone_metadata": [
+          "US/Pacific"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 747096,
+            "buildings": 92,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 390444,
+            "buildings": 92,
+            "days": 179,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 400297,
+            "buildings": 92,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 67081,
+        "missing_weather_rows": 447,
+        "calendar_excluded_valid_rows": 8683,
+        "raw_building_hours": 1614048,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Bobcat": {
+        "matched_buildings": 35,
+        "timezone_metadata": [
+          "US/Mountain"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 238867,
+            "buildings": 32,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 75515,
+            "buildings": 27,
+            "days": 139,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 118352,
+            "buildings": 33,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 174622,
+        "missing_weather_rows": 4366,
+        "calendar_excluded_valid_rows": 2318,
+        "raw_building_hours": 614040,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Bull": {
+        "matched_buildings": 123,
+        "timezone_metadata": [
+          "US/Central"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 1014684,
+            "buildings": 123,
+            "days": 364,
+            "first": "2016-01-01 01:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 510491,
+            "buildings": 123,
+            "days": 179,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 508370,
+            "buildings": 122,
+            "days": 183,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 76450,
+        "missing_weather_rows": 36594,
+        "calendar_excluded_valid_rows": 11323,
+        "raw_building_hours": 2157912,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Cockatoo": {
+        "matched_buildings": 117,
+        "timezone_metadata": [
+          "US/Eastern"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 801424,
+            "buildings": 117,
+            "days": 313,
+            "first": "2016-01-01 07:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 470478,
+            "buildings": 117,
+            "days": 179,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 478047,
+            "buildings": 117,
+            "days": 182,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 227314,
+        "missing_weather_rows": 64587,
+        "calendar_excluded_valid_rows": 10798,
+        "raw_building_hours": 2052648,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Crow": {
+        "matched_buildings": 5,
+        "timezone_metadata": [
+          "US/Eastern"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 42258,
+            "buildings": 5,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 20393,
+            "buildings": 5,
+            "days": 176,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 15482,
+            "buildings": 5,
+            "days": 146,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-11-23 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 6884,
+        "missing_weather_rows": 2288,
+        "calendar_excluded_valid_rows": 415,
+        "raw_building_hours": 87720,
+        "included_for_training": false,
+        "reasons": [
+          "fewer than 10 matched buildings",
+          "fit coverage",
+          "validation coverage"
+        ],
+        "test_available": true
+      },
+      "Eagle": {
+        "matched_buildings": 106,
+        "timezone_metadata": [
+          "US/Eastern"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 842598,
+            "buildings": 102,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 435169,
+            "buildings": 103,
+            "days": 179,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 435385,
+            "buildings": 103,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 132167,
+        "missing_weather_rows": 4750,
+        "calendar_excluded_valid_rows": 9595,
+        "raw_building_hours": 1859664,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Fox": {
+        "matched_buildings": 137,
+        "timezone_metadata": [
+          "US/Mountain"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 1174748,
+            "buildings": 136,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 577979,
+            "buildings": 136,
+            "days": 179,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 595047,
+            "buildings": 136,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 41079,
+        "missing_weather_rows": 1761,
+        "calendar_excluded_valid_rows": 12914,
+        "raw_building_hours": 2403528,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Gator": {
+        "matched_buildings": 74,
+        "timezone_metadata": [
+          "US/Eastern"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 561425,
+            "buildings": 73,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 273776,
+            "buildings": 74,
+            "days": 178,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 282720,
+            "buildings": 67,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 175133,
+        "missing_weather_rows": 210,
+        "calendar_excluded_valid_rows": 4992,
+        "raw_building_hours": 1298256,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Hog": {
+        "matched_buildings": 152,
+        "timezone_metadata": [
+          "US/Central"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 1227173,
+            "buildings": 144,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 619753,
+            "buildings": 146,
+            "days": 179,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 641337,
+            "buildings": 149,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 163993,
+        "missing_weather_rows": 573,
+        "calendar_excluded_valid_rows": 13859,
+        "raw_building_hours": 2666688,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Lamb": {
+        "matched_buildings": 146,
+        "timezone_metadata": [
+          "Europe/London"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 1228663,
+            "buildings": 146,
+            "days": 364,
+            "first": "2016-01-01 01:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 541613,
+            "buildings": 144,
+            "days": 179,
+            "first": "2017-01-01 01:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 587563,
+            "buildings": 137,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 183782,
+        "missing_weather_rows": 6964,
+        "calendar_excluded_valid_rows": 12839,
+        "raw_building_hours": 2561424,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Moose": {
+        "matched_buildings": 13,
+        "timezone_metadata": [
+          "US/Eastern"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 98121,
+            "buildings": 13,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 44890,
+            "buildings": 11,
+            "days": 176,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 48374,
+            "buildings": 12,
+            "days": 177,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 27360,
+        "missing_weather_rows": 8367,
+        "calendar_excluded_valid_rows": 960,
+        "raw_building_hours": 228072,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Mouse": {
+        "matched_buildings": 7,
+        "timezone_metadata": [
+          "Europe/London"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 56495,
+            "buildings": 7,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 21629,
+            "buildings": 7,
+            "days": 179,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 13767,
+            "buildings": 5,
+            "days": 115,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-10-23 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 30241,
+        "missing_weather_rows": 182,
+        "calendar_excluded_valid_rows": 494,
+        "raw_building_hours": 122808,
+        "included_for_training": false,
+        "reasons": [
+          "fewer than 10 matched buildings",
+          "fit coverage",
+          "validation coverage"
+        ],
+        "test_available": true
+      },
+      "Panther": {
+        "matched_buildings": 105,
+        "timezone_metadata": [
+          "US/Eastern"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 556993,
+            "buildings": 105,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 448934,
+            "buildings": 105,
+            "days": 179,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 461195,
+            "buildings": 105,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 364968,
+        "missing_weather_rows": 4,
+        "calendar_excluded_valid_rows": 10026,
+        "raw_building_hours": 1842120,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Peacock": {
+        "matched_buildings": 45,
+        "timezone_metadata": [
+          "US/Eastern"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 311866,
+            "buildings": 36,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 177743,
+            "buildings": 45,
+            "days": 179,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 194863,
+            "buildings": 45,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 98227,
+        "missing_weather_rows": 2977,
+        "calendar_excluded_valid_rows": 3804,
+        "raw_building_hours": 789480,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Rat": {
+        "matched_buildings": 305,
+        "timezone_metadata": [
+          "US/Eastern"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 2540741,
+            "buildings": 304,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 1159946,
+            "buildings": 284,
+            "days": 179,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 1174721,
+            "buildings": 276,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 443728,
+        "missing_weather_rows": 5366,
+        "calendar_excluded_valid_rows": 26418,
+        "raw_building_hours": 5350920,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Robin": {
+        "matched_buildings": 52,
+        "timezone_metadata": [
+          "Europe/London"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 451853,
+            "buildings": 52,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 218854,
+            "buildings": 51,
+            "days": 179,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 224817,
+            "buildings": 51,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 10370,
+        "missing_weather_rows": 1498,
+        "calendar_excluded_valid_rows": 4896,
+        "raw_building_hours": 912288,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      },
+      "Shrew": {
+        "matched_buildings": 9,
+        "timezone_metadata": [
+          "Europe/London"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 78385,
+            "buildings": 9,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 6823,
+            "buildings": 9,
+            "days": 88,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-03-29 00:00:00"
+          },
+          "test": {
+            "valid_rows": 0,
+            "buildings": 0,
+            "days": 0,
+            "first": null,
+            "last": null
+          }
+        },
+        "invalid_meter_rows": 72040,
+        "missing_weather_rows": 216,
+        "calendar_excluded_valid_rows": 432,
+        "raw_building_hours": 157896,
+        "included_for_training": false,
+        "reasons": [
+          "fewer than 10 matched buildings",
+          "fit coverage",
+          "validation coverage"
+        ],
+        "test_available": false
+      },
+      "Swan": {
+        "matched_buildings": 19,
+        "timezone_metadata": [
+          "US/Pacific"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 0,
+            "buildings": 0,
+            "days": 0,
+            "first": null,
+            "last": null
+          },
+          "validation": {
+            "valid_rows": 74649,
+            "buildings": 19,
+            "days": 179,
+            "first": "2017-01-01 01:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 83339,
+            "buildings": 19,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 174155,
+        "missing_weather_rows": 281,
+        "calendar_excluded_valid_rows": 912,
+        "raw_building_hours": 333336,
+        "included_for_training": false,
+        "reasons": [
+          "fit coverage"
+        ],
+        "test_available": true
+      },
+      "Wolf": {
+        "matched_buildings": 36,
+        "timezone_metadata": [
+          "Europe/Dublin"
+        ],
+        "partitions": {
+          "fit": {
+            "valid_rows": 311737,
+            "buildings": 36,
+            "days": 364,
+            "first": "2016-01-01 00:00:00",
+            "last": "2016-12-29 23:00:00"
+          },
+          "validation": {
+            "valid_rows": 154377,
+            "buildings": 36,
+            "days": 179,
+            "first": "2017-01-01 00:00:00",
+            "last": "2017-06-28 23:00:00"
+          },
+          "test": {
+            "valid_rows": 158444,
+            "buildings": 36,
+            "days": 184,
+            "first": "2017-07-01 00:00:00",
+            "last": "2017-12-31 23:00:00"
+          }
+        },
+        "invalid_meter_rows": 2259,
+        "missing_weather_rows": 1383,
+        "calendar_excluded_valid_rows": 3384,
+        "raw_building_hours": 631584,
+        "included_for_training": true,
+        "reasons": [],
+        "test_available": true
+      }
+    },
+    "notes": [
+      "Raw electricity chosen explicitly; finite strictly positive kWh as in original loader. Zero exclusion can bias results.",
+      "Weather joined by site and recorded timestamp; missing or nonfinite weather excluded.",
+      "No imputation, scaling, sampling, or training in audit.",
+      "Calendar partition uses recorded local wall time; two-day embargo reduces timezone boundary overlap but does not verify actual timezone alignment.",
+      "Eligibility uses fit and validation coverage only, not test performance.",
+      "Contemporaneous load estimation, not future forecast."
+    ]
+  },
+  "code_sha256": {
+    "correction_v1/protocol.py": "54eecf75f37c9aad551d71d5745633ff63a9d61c90b87fcba66a82f83e7f92e4",
+    "correction_v3/run_adaptive.py": "862cb89a8d4606df1d290b84a47836b29b3e5423b1938f2329091a8e35c83cc7",
+    "correction_v2/run_personalized.py": "d14732f87b6451b2436a8878c7711bc58c16ddefb9fcd56418854a3254fb5ee0",
+    "correction_v1/run_corrected.py": "0dad1ab5302a6132c15c552e9e6814a1732e3d768b4324abfb7a034a4c3a943a",
+    "sims/rcore.py": "bf7d43e012281f1fb72d430f2dc7587e4c6ab2b0cb32aff8a69e47fe171f093e",
+    "correction_v4/run_frozen.py": "e279351e91569d95b079d6db2b0133faf749e6d7e0b3f7895af472fb0049f901",
+    "correction_v4/v3_reference.json": "292917a4f5d26994597e956174e0cc2ab22561c062a95b7d885d90a8eac1a2f4",
+    "correction_v5/run_synchronized.py": "bf7b3e3498030dd2a1a9c05caac7af0d5168a1d5ce5c48d516a0810d5886cacc",
+    "correction_v6/audit_bdg2.py": "975b9510c74fb7b3767f9ef1764f369e8988f3c64fa4aa39bf243064ea589e4f",
+    "correction_v6/run_bdg2.py": "6fdea075c330846ca1ac3b8911ee413a6c9244e8d70b897f76e5c5cce6df67f0"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "quick": false,
+  "cap": 3000,
+  "validation_cap": 10000,
+  "runs": [
+    {
+      "seed": 0,
+      "global_config": {
+        "alpha": 0.001,
+        "lr": 0.05,
+        "epochs": 1,
+        "rounds": 40
+      },
+      "central_alpha": 0.0001,
+      "proximal_common": [
+        0.01,
+        0.01
+      ],
+      "proximal_adaptive": {
+        "Bear": [
+          0.1,
+          0.001
+        ],
+        "Bobcat": [
+          0.0001,
+          0.0
+        ],
+        "Bull": [
+          0.01,
+          0.1
+        ],
+        "Cockatoo": [
+          0.01,
+          0.1
+        ],
+        "Eagle": [
+          0.01,
+          0.1
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.01,
+          0.0
+        ],
+        "Hog": [
+          0.0001,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.0001,
+          0.1
+        ],
+        "Panther": [
+          0.0001,
+          0.1
+        ],
+        "Peacock": [
+          0.01,
+          0.1
+        ],
+        "Rat": [
+          0.1,
+          1.0
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.0001,
+          0.0
+        ]
+      },
+      "local_common": [
+        0.01,
+        0.0
+      ],
+      "local_adaptive": {
+        "Bear": [
+          0.1,
+          0.0
+        ],
+        "Bobcat": [
+          0.0001,
+          0.0
+        ],
+        "Bull": [
+          0.01,
+          0.0
+        ],
+        "Cockatoo": [
+          0.01,
+          0.0
+        ],
+        "Eagle": [
+          0.01,
+          0.0
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.01,
+          0.0
+        ],
+        "Hog": [
+          0.0001,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.1,
+          0.0
+        ],
+        "Panther": [
+          0.0001,
+          0.0
+        ],
+        "Peacock": [
+          0.01,
+          0.0
+        ],
+        "Rat": [
+          0.1,
+          0.0
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.0001,
+          0.0
+        ]
+      },
+      "binary_common": [
+        0.01,
+        0.0
+      ],
+      "binary_adaptive": {
+        "Bear": [
+          0.1,
+          0.0
+        ],
+        "Bobcat": [
+          0.0001,
+          0.0
+        ],
+        "Bull": [
+          0.01,
+          0.0
+        ],
+        "Cockatoo": [
+          0.01,
+          0.0
+        ],
+        "Eagle": [
+          0.01,
+          0.0
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.01,
+          0.0
+        ],
+        "Hog": [
+          0.0001,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.1,
+          0.0
+        ],
+        "Panther": [
+          0.0001,
+          0.0
+        ],
+        "Peacock": [
+          0.01,
+          0.0
+        ],
+        "Rat": [
+          0.1,
+          0.0
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.0001,
+          0.0
+        ]
+      },
+      "sgd_config": {
+        "epochs": 10,
+        "lr": 0.05,
+        "alpha": 0.001
+      },
+      "sample_counts": {
+        "Bear": [
+          3000,
+          10000
+        ],
+        "Bobcat": [
+          3000,
+          10000
+        ],
+        "Bull": [
+          3000,
+          10000
+        ],
+        "Cockatoo": [
+          3000,
+          10000
+        ],
+        "Eagle": [
+          3000,
+          10000
+        ],
+        "Fox": [
+          3000,
+          10000
+        ],
+        "Gator": [
+          3000,
+          10000
+        ],
+        "Hog": [
+          3000,
+          10000
+        ],
+        "Lamb": [
+          3000,
+          10000
+        ],
+        "Moose": [
+          3000,
+          10000
+        ],
+        "Panther": [
+          3000,
+          10000
+        ],
+        "Peacock": [
+          3000,
+          10000
+        ],
+        "Rat": [
+          3000,
+          10000
+        ],
+        "Robin": [
+          3000,
+          10000
+        ],
+        "Wolf": [
+          3000,
+          10000
+        ]
+      }
+    },
+    {
+      "seed": 1,
+      "global_config": {
+        "alpha": 0.001,
+        "lr": 0.05,
+        "epochs": 1,
+        "rounds": 40
+      },
+      "central_alpha": 0.0001,
+      "proximal_common": [
+        0.01,
+        0.01
+      ],
+      "proximal_adaptive": {
+        "Bear": [
+          0.1,
+          0.0
+        ],
+        "Bobcat": [
+          0.001,
+          0.0
+        ],
+        "Bull": [
+          0.001,
+          0.001
+        ],
+        "Cockatoo": [
+          0.0001,
+          0.0
+        ],
+        "Eagle": [
+          0.0001,
+          0.1
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.1,
+          0.1
+        ],
+        "Hog": [
+          0.001,
+          0.01
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.0001,
+          0.1
+        ],
+        "Panther": [
+          0.0001,
+          0.1
+        ],
+        "Peacock": [
+          0.01,
+          0.1
+        ],
+        "Rat": [
+          0.1,
+          0.1
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.0001,
+          0.0
+        ]
+      },
+      "local_common": [
+        0.01,
+        0.0
+      ],
+      "local_adaptive": {
+        "Bear": [
+          0.1,
+          0.0
+        ],
+        "Bobcat": [
+          0.001,
+          0.0
+        ],
+        "Bull": [
+          0.001,
+          0.0
+        ],
+        "Cockatoo": [
+          0.0001,
+          0.0
+        ],
+        "Eagle": [
+          0.0001,
+          0.0
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.1,
+          0.0
+        ],
+        "Hog": [
+          0.01,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.1,
+          0.0
+        ],
+        "Panther": [
+          0.0001,
+          0.0
+        ],
+        "Peacock": [
+          0.1,
+          0.0
+        ],
+        "Rat": [
+          0.1,
+          0.0
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.0001,
+          0.0
+        ]
+      },
+      "binary_common": [
+        0.01,
+        0.0
+      ],
+      "binary_adaptive": {
+        "Bear": [
+          0.1,
+          0.0
+        ],
+        "Bobcat": [
+          0.001,
+          0.0
+        ],
+        "Bull": [
+          0.001,
+          0.0
+        ],
+        "Cockatoo": [
+          0.0001,
+          0.0
+        ],
+        "Eagle": [
+          0.0001,
+          0.0
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.1,
+          0.0
+        ],
+        "Hog": [
+          0.01,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.1,
+          0.0
+        ],
+        "Panther": [
+          0.0001,
+          0.0
+        ],
+        "Peacock": [
+          0.1,
+          0.0
+        ],
+        "Rat": [
+          0.1,
+          0.0
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.0001,
+          0.0
+        ]
+      },
+      "sgd_config": {
+        "epochs": 10,
+        "lr": 0.05,
+        "alpha": 0.001
+      },
+      "sample_counts": {
+        "Bear": [
+          3000,
+          10000
+        ],
+        "Bobcat": [
+          3000,
+          10000
+        ],
+        "Bull": [
+          3000,
+          10000
+        ],
+        "Cockatoo": [
+          3000,
+          10000
+        ],
+        "Eagle": [
+          3000,
+          10000
+        ],
+        "Fox": [
+          3000,
+          10000
+        ],
+        "Gator": [
+          3000,
+          10000
+        ],
+        "Hog": [
+          3000,
+          10000
+        ],
+        "Lamb": [
+          3000,
+          10000
+        ],
+        "Moose": [
+          3000,
+          10000
+        ],
+        "Panther": [
+          3000,
+          10000
+        ],
+        "Peacock": [
+          3000,
+          10000
+        ],
+        "Rat": [
+          3000,
+          10000
+        ],
+        "Robin": [
+          3000,
+          10000
+        ],
+        "Wolf": [
+          3000,
+          10000
+        ]
+      }
+    },
+    {
+      "seed": 2,
+      "global_config": {
+        "alpha": 0.001,
+        "lr": 0.05,
+        "epochs": 1,
+        "rounds": 20
+      },
+      "central_alpha": 0.0001,
+      "proximal_common": [
+        0.01,
+        0.01
+      ],
+      "proximal_adaptive": {
+        "Bear": [
+          0.1,
+          0.0
+        ],
+        "Bobcat": [
+          0.0001,
+          0.0
+        ],
+        "Bull": [
+          0.0001,
+          0.1
+        ],
+        "Cockatoo": [
+          0.0001,
+          0.01
+        ],
+        "Eagle": [
+          0.0001,
+          0.1
+        ],
+        "Fox": [
+          0.01,
+          0.01
+        ],
+        "Gator": [
+          0.1,
+          0.1
+        ],
+        "Hog": [
+          0.0001,
+          0.01
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.0001,
+          0.1
+        ],
+        "Panther": [
+          0.0001,
+          0.1
+        ],
+        "Peacock": [
+          0.01,
+          0.1
+        ],
+        "Rat": [
+          0.1,
+          1.0
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.01,
+          0.0
+        ]
+      },
+      "local_common": [
+        0.01,
+        0.0
+      ],
+      "local_adaptive": {
+        "Bear": [
+          0.1,
+          0.0
+        ],
+        "Bobcat": [
+          0.0001,
+          0.0
+        ],
+        "Bull": [
+          0.001,
+          0.0
+        ],
+        "Cockatoo": [
+          0.001,
+          0.0
+        ],
+        "Eagle": [
+          0.0001,
+          0.0
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.1,
+          0.0
+        ],
+        "Hog": [
+          0.0001,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.1,
+          0.0
+        ],
+        "Panther": [
+          0.0001,
+          0.0
+        ],
+        "Peacock": [
+          0.01,
+          0.0
+        ],
+        "Rat": [
+          0.1,
+          0.0
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.01,
+          0.0
+        ]
+      },
+      "binary_common": [
+        0.01,
+        0.0
+      ],
+      "binary_adaptive": {
+        "Bear": [
+          0.1,
+          0.0
+        ],
+        "Bobcat": [
+          0.0001,
+          0.0
+        ],
+        "Bull": [
+          0.001,
+          0.0
+        ],
+        "Cockatoo": [
+          0.001,
+          0.0
+        ],
+        "Eagle": [
+          0.0001,
+          0.0
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.1,
+          0.0
+        ],
+        "Hog": [
+          0.0001,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.1,
+          0.0
+        ],
+        "Panther": [
+          0.0001,
+          0.0
+        ],
+        "Peacock": [
+          0.01,
+          0.0
+        ],
+        "Rat": [
+          0.1,
+          0.0
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.01,
+          0.0
+        ]
+      },
+      "sgd_config": {
+        "epochs": 20,
+        "lr": 0.05,
+        "alpha": 0.001
+      },
+      "sample_counts": {
+        "Bear": [
+          3000,
+          10000
+        ],
+        "Bobcat": [
+          3000,
+          10000
+        ],
+        "Bull": [
+          3000,
+          10000
+        ],
+        "Cockatoo": [
+          3000,
+          10000
+        ],
+        "Eagle": [
+          3000,
+          10000
+        ],
+        "Fox": [
+          3000,
+          10000
+        ],
+        "Gator": [
+          3000,
+          10000
+        ],
+        "Hog": [
+          3000,
+          10000
+        ],
+        "Lamb": [
+          3000,
+          10000
+        ],
+        "Moose": [
+          3000,
+          10000
+        ],
+        "Panther": [
+          3000,
+          10000
+        ],
+        "Peacock": [
+          3000,
+          10000
+        ],
+        "Rat": [
+          3000,
+          10000
+        ],
+        "Robin": [
+          3000,
+          10000
+        ],
+        "Wolf": [
+          3000,
+          10000
+        ]
+      }
+    },
+    {
+      "seed": 3,
+      "global_config": {
+        "alpha": 0.001,
+        "lr": 0.05,
+        "epochs": 1,
+        "rounds": 40
+      },
+      "central_alpha": 0.0001,
+      "proximal_common": [
+        0.01,
+        0.01
+      ],
+      "proximal_adaptive": {
+        "Bear": [
+          0.01,
+          0.1
+        ],
+        "Bobcat": [
+          0.01,
+          0.0
+        ],
+        "Bull": [
+          0.01,
+          0.01
+        ],
+        "Cockatoo": [
+          0.0001,
+          0.1
+        ],
+        "Eagle": [
+          0.0001,
+          0.1
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.1,
+          0.0
+        ],
+        "Hog": [
+          0.0001,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.0001,
+          0.1
+        ],
+        "Panther": [
+          0.0001,
+          0.1
+        ],
+        "Peacock": [
+          0.01,
+          0.1
+        ],
+        "Rat": [
+          0.1,
+          0.1
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.0001,
+          0.01
+        ]
+      },
+      "local_common": [
+        0.01,
+        0.0
+      ],
+      "local_adaptive": {
+        "Bear": [
+          0.01,
+          0.0
+        ],
+        "Bobcat": [
+          0.01,
+          0.0
+        ],
+        "Bull": [
+          0.01,
+          0.0
+        ],
+        "Cockatoo": [
+          0.0001,
+          0.0
+        ],
+        "Eagle": [
+          0.0001,
+          0.0
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.1,
+          0.0
+        ],
+        "Hog": [
+          0.0001,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.1,
+          0.0
+        ],
+        "Panther": [
+          0.0001,
+          0.0
+        ],
+        "Peacock": [
+          0.01,
+          0.0
+        ],
+        "Rat": [
+          0.01,
+          0.0
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.0001,
+          0.0
+        ]
+      },
+      "binary_common": [
+        0.01,
+        0.0
+      ],
+      "binary_adaptive": {
+        "Bear": [
+          0.01,
+          0.0
+        ],
+        "Bobcat": [
+          0.01,
+          0.0
+        ],
+        "Bull": [
+          0.01,
+          0.0
+        ],
+        "Cockatoo": [
+          0.0001,
+          0.0
+        ],
+        "Eagle": [
+          0.0001,
+          0.0
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.1,
+          0.0
+        ],
+        "Hog": [
+          0.0001,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.1,
+          0.0
+        ],
+        "Panther": [
+          0.0001,
+          0.0
+        ],
+        "Peacock": [
+          0.01,
+          0.0
+        ],
+        "Rat": [
+          0.01,
+          0.0
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.0001,
+          0.0
+        ]
+      },
+      "sgd_config": {
+        "epochs": 10,
+        "lr": 0.05,
+        "alpha": 0.001
+      },
+      "sample_counts": {
+        "Bear": [
+          3000,
+          10000
+        ],
+        "Bobcat": [
+          3000,
+          10000
+        ],
+        "Bull": [
+          3000,
+          10000
+        ],
+        "Cockatoo": [
+          3000,
+          10000
+        ],
+        "Eagle": [
+          3000,
+          10000
+        ],
+        "Fox": [
+          3000,
+          10000
+        ],
+        "Gator": [
+          3000,
+          10000
+        ],
+        "Hog": [
+          3000,
+          10000
+        ],
+        "Lamb": [
+          3000,
+          10000
+        ],
+        "Moose": [
+          3000,
+          10000
+        ],
+        "Panther": [
+          3000,
+          10000
+        ],
+        "Peacock": [
+          3000,
+          10000
+        ],
+        "Rat": [
+          3000,
+          10000
+        ],
+        "Robin": [
+          3000,
+          10000
+        ],
+        "Wolf": [
+          3000,
+          10000
+        ]
+      }
+    },
+    {
+      "seed": 4,
+      "global_config": {
+        "alpha": 0.001,
+        "lr": 0.05,
+        "epochs": 1,
+        "rounds": 40
+      },
+      "central_alpha": 0.0001,
+      "proximal_common": [
+        0.01,
+        0.01
+      ],
+      "proximal_adaptive": {
+        "Bear": [
+          0.01,
+          0.1
+        ],
+        "Bobcat": [
+          0.01,
+          0.0
+        ],
+        "Bull": [
+          0.01,
+          0.01
+        ],
+        "Cockatoo": [
+          0.0001,
+          0.1
+        ],
+        "Eagle": [
+          0.01,
+          0.01
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.1,
+          0.001
+        ],
+        "Hog": [
+          0.0001,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.0001,
+          0.1
+        ],
+        "Panther": [
+          0.0001,
+          0.1
+        ],
+        "Peacock": [
+          0.01,
+          0.1
+        ],
+        "Rat": [
+          0.1,
+          0.1
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.0001,
+          0.01
+        ]
+      },
+      "local_common": [
+        0.01,
+        0.0
+      ],
+      "local_adaptive": {
+        "Bear": [
+          0.1,
+          0.0
+        ],
+        "Bobcat": [
+          0.01,
+          0.0
+        ],
+        "Bull": [
+          0.01,
+          0.0
+        ],
+        "Cockatoo": [
+          0.01,
+          0.0
+        ],
+        "Eagle": [
+          0.01,
+          0.0
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.1,
+          0.0
+        ],
+        "Hog": [
+          0.0001,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.1,
+          0.0
+        ],
+        "Panther": [
+          0.0001,
+          0.0
+        ],
+        "Peacock": [
+          0.01,
+          0.0
+        ],
+        "Rat": [
+          0.1,
+          0.0
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.001,
+          0.0
+        ]
+      },
+      "binary_common": [
+        0.01,
+        0.0
+      ],
+      "binary_adaptive": {
+        "Bear": [
+          0.1,
+          0.0
+        ],
+        "Bobcat": [
+          0.01,
+          0.0
+        ],
+        "Bull": [
+          0.01,
+          0.0
+        ],
+        "Cockatoo": [
+          0.01,
+          0.0
+        ],
+        "Eagle": [
+          0.01,
+          0.0
+        ],
+        "Fox": [
+          0.01,
+          0.0
+        ],
+        "Gator": [
+          0.1,
+          0.0
+        ],
+        "Hog": [
+          0.0001,
+          0.0
+        ],
+        "Lamb": [
+          1.0,
+          0.0
+        ],
+        "Moose": [
+          0.1,
+          0.0
+        ],
+        "Panther": [
+          0.0001,
+          0.0
+        ],
+        "Peacock": [
+          0.01,
+          0.0
+        ],
+        "Rat": [
+          0.1,
+          0.0
+        ],
+        "Robin": [
+          0.1,
+          0.0
+        ],
+        "Wolf": [
+          0.001,
+          0.0
+        ]
+      },
+      "sgd_config": {
+        "epochs": 10,
+        "lr": 0.05,
+        "alpha": 0.001
+      },
+      "sample_counts": {
+        "Bear": [
+          3000,
+          10000
+        ],
+        "Bobcat": [
+          3000,
+          10000
+        ],
+        "Bull": [
+          3000,
+          10000
+        ],
+        "Cockatoo": [
+          3000,
+          10000
+        ],
+        "Eagle": [
+          3000,
+          10000
+        ],
+        "Fox": [
+          3000,
+          10000
+        ],
+        "Gator": [
+          3000,
+          10000
+        ],
+        "Hog": [
+          3000,
+          10000
+        ],
+        "Lamb": [
+          3000,
+          10000
+        ],
+        "Moose": [
+          3000,
+          10000
+        ],
+        "Panther": [
+          3000,
+          10000
+        ],
+        "Peacock": [
+          3000,
+          10000
+        ],
+        "Rat": [
+          3000,
+          10000
+        ],
+        "Robin": [
+          3000,
+          10000
+        ],
+        "Wolf": [
+          3000,
+          10000
+        ]
+      }
+    }
+  ],
+  "notes": [
+    "Positive finite raw electricity only; contemporaneous estimation, not future forecasting.",
+    "Recorded local timestamps and two-day embargo; timezone alignment not independently verified.",
+    "Uniform sample of building-hours per site: fit/refit cap 3000, validation cap 10000 (fixed across seeds); all eligible test hours scored.",
+    "Refit sample drawn from combined fit and validation; macro tuning; pooled training scaler, not private.",
+    "Gaussian masking simulation; equal sampled site weights when cap reached; not cryptographic privacy.",
+    "Same fixed calendar across seeds; no independent temporal replications. BDG2 domain previously examined in original manuscript."
+  ]
+}

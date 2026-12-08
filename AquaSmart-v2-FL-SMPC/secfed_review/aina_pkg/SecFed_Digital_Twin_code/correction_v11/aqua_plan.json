@@ -1,0 +1,121 @@
+{
+  "protocol": "secfed-v11-aqua-fixed-roster",
+  "source_commit": "bb7bc65e50a8ca009718b8cd15357b3d5f3187a1",
+  "v5_manifest_sha256": "dc210c55643a97061046d4eb5cd8b16828db3b86279d04b22f429cd6432ba1bc",
+  "cut1": "2021-07-20 00:00:00",
+  "cut2": "2021-08-10 00:00:00",
+  "sites": {
+    "IoTPond2": {
+      "train": 50,
+      "test": 31,
+      "csv_sha256_crlf": "be6b8d9113d2c32d82a6fe8fa51538bcd1085a1034681e8b7f2d67275436eb63"
+    },
+    "IoTPond3": {
+      "train": 49,
+      "test": 26,
+      "csv_sha256_crlf": "a1980e80250bfd610274acb3e281ebf93ba2b1e5449c61982bf97d262f8c01be"
+    },
+    "IoTPond4": {
+      "train": 45,
+      "test": 22,
+      "csv_sha256_crlf": "ff3822f2e28b191e126d9b92fc6ea6a7be36b1fc5924ac97af1a83f7ec598634"
+    },
+    "IoTPond6": {
+      "train": 46,
+      "test": 35,
+      "csv_sha256_crlf": "5da60c205dc569f147ec9f20b285c869884171741316a3b9af052850b68193ed"
+    },
+    "IoTPond7": {
+      "train": 41,
+      "test": 12,
+      "csv_sha256_crlf": "2843c355ea53f5ecfb022279fd4689552d9576bbcff7553dbb8652757bb9f1e3"
+    },
+    "IoTPond8": {
+      "train": 30,
+      "test": 8,
+      "csv_sha256_crlf": "1260a962f979876a1d451a55208bcd9e7fef077e3d13ccfee98863f6afb128a7"
+    },
+    "IoTPond9": {
+      "train": 49,
+      "test": 50,
+      "csv_sha256_crlf": "9e3aea85c8f2b68504548e3ef273a8cb032a2817118d82da4a6b5758e615bf54"
+    },
+    "IoTpond1": {
+      "train": 43,
+      "test": 29,
+      "csv_sha256_crlf": "102187a176eb642718632221cbb4cf880dd10fa4b6ca23c2e75bb560cfd4a8a6"
+    }
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "global_config": {
+        "alpha": 0.0001,
+        "lr": 0.1,
+        "epochs": 5,
+        "rounds": 80
+      },
+      "sgd_config": {
+        "epochs": 1,
+        "lr": 0.05,
+        "alpha": 0.0001
+      }
+    },
+    {
+      "seed": 1,
+      "global_config": {
+        "alpha": 0.0001,
+        "lr": 0.1,
+        "epochs": 5,
+        "rounds": 80
+      },
+      "sgd_config": {
+        "epochs": 1,
+        "lr": 0.05,
+        "alpha": 0.0001
+      }
+    },
+    {
+      "seed": 2,
+      "global_config": {
+        "alpha": 0.0001,
+        "lr": 0.1,
+        "epochs": 5,
+        "rounds": 80
+      },
+      "sgd_config": {
+        "epochs": 1,
+        "lr": 0.05,
+        "alpha": 0.0001
+      }
+    },
+    {
+      "seed": 3,
+      "global_config": {
+        "alpha": 0.0001,
+        "lr": 0.1,
+        "epochs": 5,
+        "rounds": 80
+      },
+      "sgd_config": {
+        "epochs": 1,
+        "lr": 0.05,
+        "alpha": 0.0001
+      }
+    },
+    {
+      "seed": 4,
+      "global_config": {
+        "alpha": 0.0001,
+        "lr": 0.1,
+        "epochs": 5,
+        "rounds": 80
+      },
+      "sgd_config": {
+        "epochs": 1,
+        "lr": 0.05,
+        "alpha": 0.0001
+      }
+    }
+  ]
+}

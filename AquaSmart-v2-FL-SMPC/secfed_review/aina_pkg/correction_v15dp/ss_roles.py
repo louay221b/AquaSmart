@@ -1,0 +1,47 @@
+import argparse, hashlib,json,os,socket,time,sys
+from contextlib import ExitStack
+from pathlib import Path
+import numpy as np
+from cryptography.hazmat.primitives import serialization
+from roles import Peer,enroll_connections,sum_at_coordinator,sum_at_client,isolation_probe
+from settings import SecureClient,SecureServer,_server_tls_context,_client_tls_context,write_json
+from dp_math import *
+from ns_guard import wait_release
+from budget_guard import reserve
+def coordinator(a,p,keys,session):
+    N=sum(p['counts'].values()); K=len(keys); probe=isolation_probe() if a.isolated else None
+    if probe:
+        for path in ('/input/train.npy','/input/target.npz','/secrets/identity.pem','/reference','/workspace','/ledger','/policy'):
+            if Path(path).exists(): raise RuntimeError('Unexpected coordinator path '+path)
+            if path not in probe['unreadable_paths']: probe['unreadable_paths'].append(path)
+    ctx=_server_tls_context(a.ca,a.cert,a.tls_key)
+    with ExitStack() as stack:
+        ls=stack.enter_context(socket.create_server(('127.0.0.1',a.port))); ls.settimeout(a.timeout); print('READY',ls.getsockname()[1],flush=True); t=time.perf_counter(); peers=enroll_connections(ls,ctx,tuple(keys),stack,a.timeout); conn=time.perf_counter()-t; rec=[]
+        def agg(label,d):
+            v,r=sum_at_coordinator(peers,SecureServer(keys,d,scale=SCALE),session(label)); rec.append(dict(phase=label,dimension=d,scale=SCALE,**r)); return v
+        r_1=agg('R1',44); r_n=agg('noise',2); r_2=agg('R2',16)
+        s=result(r_1,r_n,r_2); s.update(rounds=rec,connection_wall_sec=conn,tls_versions=sorted({v.sock.version() for v in peers.values()}),isolation=probe); write_json(a.output,s)
+def donor(a,p,keys,session):
+    if not all((a.policy,a.ledger,a.release_id)): raise ValueError('Local release authorization required')
+    reserve(a.policy,a.ledger,a.plan,a.input,a.site,a.release_id)
+    N=sum(p['counts'].values()); rows=np.load(a.input,allow_pickle=False)
+    if rows.shape!=(p['counts'][a.site],P+1) or not np.isfinite(rows).all(): raise ValueError('Invalid donor rows')
+    if [int(np.sum(rows[:,8]==m)) for m in range(12)]!=p['month_counts'][a.site]: raise ValueError('Public stratum counts mismatch')
+    # OS entropy, never a public experimental seed. Noise is generated once per release.
+    l=local(rows,p['eps_units']/1000,np.random.default_rng())
+    key=serialization.load_pem_private_key(Path(a.identity_key).read_bytes(),password=None); client=SecureClient(a.site,signing_key=key)
+    if client.identity_public_key!=keys[a.site]: raise ValueError('Identity mismatch')
+    ctx=_client_tls_context(a.ca,a.cert,a.tls_key)
+    with socket.create_connection(('127.0.0.1',a.port),timeout=a.timeout) as raw,ctx.wrap_socket(raw,server_hostname='localhost') as sock:
+        peer=Peer(sock)
+        def agg(label,v,d): return sum_at_client(peer,client,keys,v,session(label),d,SCALE)
+        a1=agg('R1',r1(l,N),44); K=len(keys); bn=agg('noise',noise(l,K),2); agg('R2',r2(l,regional(a1),decode_noise(bn)[0],K),16)
+    if a.isolated: print('SITE_NS',os.readlink('/proc/self/ns/mnt'),os.readlink('/proc/self/ns/pid'),flush=True)
+def main():
+    ap=argparse.ArgumentParser(); ap.add_argument('role',choices=['coordinator','donor']); ap.add_argument('--plan',required=True); ap.add_argument('--run-id',required=True); ap.add_argument('--port',type=int,required=True); ap.add_argument('--timeout',type=float,default=90)
+    for k in ('ca','cert','tls-key','identities','site','input','identity-key','output','policy','ledger','release-id'): ap.add_argument('--'+k)
+    ap.add_argument('--isolated',action='store_true'); a=ap.parse_args(); raw=Path(a.plan).read_bytes(); p=json.loads(raw); keys={k:bytes.fromhex(v) for k,v in json.loads(Path(a.identities).read_text()).items()}; keys={k:keys[k] for k in p['counts']}; session=lambda phase:f'secfed-v15dp:{a.run_id}:{hashlib.sha256(raw).hexdigest()}:{phase}'; (coordinator if a.role=='coordinator' else donor)(a,p,keys,session)
+    if a.isolated:
+        if a.role=='coordinator': print('COORD_READY_FOR_NS_CHECK',file=sys.stderr,flush=True)
+        wait_release(a.timeout*(p['config']['rounds']+5)+30)
+if __name__=='__main__': main()
