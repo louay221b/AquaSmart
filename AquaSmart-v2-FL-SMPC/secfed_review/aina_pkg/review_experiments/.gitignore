@@ -1,0 +1,4 @@
+results/
+scratch/
+*.pkl
+__pycache__/
